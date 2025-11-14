@@ -1,0 +1,14 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background: pink;
+    color: rgb(49, 50, 52);
+}
+
+section {
+    margin: 2px;
+
+}

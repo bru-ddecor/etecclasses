@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display Flex</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .pai{
+            padding: 1rem;
+            border: 1px solid #033652;
+            display: flex;
+            gap: .5rem;
+            justify-content: space-between; /*alinha horizontalmente*/
+            /* justify-content: center; */
+            /* justify-content: space-around; */
+            align-items: center;/*alinha verticalmente
+            /* flex-direction: column-reverse; */
+            height: 700px;
+            flex-wrap: wrap;
+            align-content: stretch;
+        }
+        .pai div {
+            max-width: 300px;/*largura maxima*/
+            width: 100%;/*100% do espaço disponivel*/
+            height: 50px;
+            background: #0272af;
+            border: 1px solid #033652;
+            font-size: 1.2rem;
+            color: #fff;
+            text-align: center;
+        }
+    </style>
+ </head>
+ <body>
+    <header>
+        <h1>Display Flex</h1>
+    </header>
+    <main>
+        <div class="pai">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+            <div>5</div>
+            <div>6</div>
+            <div>7</div>
+            <div>8</div>
+            <div>9</div>
+        </div>
+    </main>
+ </body>
+ </html>

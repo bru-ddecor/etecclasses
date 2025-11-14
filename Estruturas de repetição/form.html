@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <h1>Estruturas de repetição em Javascript</h1>
+    <form id="formulario">
+        <div>
+        <label for="nome">Nome: </label>
+        <input type="text" name="nome" id="nome">
+    </div>
+    <div>
+        <label for="idade">Idade: </label>
+        <input type="text" name="idade" id="idade">
+    </div>
+    
+    <div>
+        <label for="valor">Valor em dinheiro: </label>
+        <input type="text" name="valor" id="valor">
+    </div>
+    <div>
+        <button id="enviar" type="submit">Enviar</button>
+    </div>
+    </form>
+    <script>
+        const formulario = document.getElementById('formulario');
+        console.log(formulario)
+        formulario.addEventListener('submit', (e)=> {//função de seta (arrow function)
+        //alert("Clicou no botão");
+        e.preventDefault();
+        let nome = document.getElementById('nome').value
+        let idade = parseInt(document.getElementById('idade').value)
+        let niver = idade + 1;
+        alert("Olá, "+nome+" você agora tem "+niver);
+
+        let valor = parseInt(document.getElementById('valor').value)
+        let resultado = valor / 5.8;
+        alert(nome+", com esse valor você pode comprar "+resultado.toFixed(2)+" Litros de gasolina");
+    })//escutador de eventos
+    </script>
+</body>
+</html>

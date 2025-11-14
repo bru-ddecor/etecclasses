@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estruturas de repetição</title>
+</head>
+<body>
+    <script>
+        console.log("--------------FOR------------");
+        for(let i = 0; i<= 10; i++) {
+            console.log ("Numero: "+i);
+        }
+
+        for(let j = 2; j < 10; j++) {
+            console.log("J agora é: "+j);
+        }
+        console.log("-------------While------------")
+        let k = 0;
+        while (k <= 50) {
+            console.log("Número: " + k);
+            k++;
+        }
+        console.log("-------------ARRAYs------------");
+        //array (vetor)
+        let lista = ['Valor 1', 'Valor 2', 'Valor 3', 2025, true];
+        console.log(lista[0]);
+        console.log(lista[1]);
+
+        console.log("---------------Objeto-----------");
+        const pessoa = {
+            //pares chave: valor
+            'nome': "Bruna",
+            'idade': 20,
+            'cidade': "Barueri"
+        }
+        console.log(pessoa['nome']);
+        console.log(pessoa['cidade']);
+        console.log(pessoa.idade);
+        console.log("=============== IMPRMIR ARRAY ================");
+        for(let i = 0; i < lista.lenght; i++) {
+            console.log(lista[i]);
+        }
+        for(let chave in pessoa) {
+            console.log(chave + ": "+pessoa[chave]);
+        }
+    </script>
+</body>
+</html>
